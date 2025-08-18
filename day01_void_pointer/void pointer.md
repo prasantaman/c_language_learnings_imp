@@ -1,5 +1,3 @@
-
-````md
 # Void Pointer in C
 
 - **Definition**:  
